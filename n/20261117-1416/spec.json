@@ -1,0 +1,24 @@
+{
+ "date": "17 NOV 2026",
+ "title": "Nike unveils the *Vaporfly 5*",
+ "hook": "New dual-foam midsole and wave plate. Release is planned for fall 2027.",
+ "icon": "shoe",
+ "seed": 11,
+ "category": "DROPS & SHOES",
+ "accent": "#FF3DCB",
+ "accentDeep": "#A82889",
+ "hue": 241,
+ "kicker": "NEWS · DROPS & SHOES",
+ "slides": [
+  {"label":"What dropped","h":"A *redesigned* Vaporfly","c":"Nike revealed the Vaporfly 5 as the shoe nears its tenth anniversary. It is still a prototype, with a wave-shaped Flyplate and a two-layer ZoomX midsole.","icon":"shoe"},
+  {"label":"Key details","h":"New *ZoomX LT* foam","stat":["8%","more energy return, Nike claim"],"c":"ZoomX LT sits on top of standard ZoomX. Nike says it is 17% lighter than regular ZoomX. Price is not announced yet.","icon":"stopwatch"},
+  {"label":"Why it's hyped","h":"The *icon* gets a rethink","c":"Nike says the finished shoe arrives in fall 2027. Specs may still change before launch, as this is a prototype.","icon":"flame"}
+ ],
+ "sources": ["Complex, 16 Nov 2026","T3, 16 Nov 2026"],
+ "story": "nike-vaporfly-5-reveal",
+ "facts": [
+  {"claim":"Nike revealed Vaporfly 5 prototype; dual-layer midsole ZoomX LT over standard ZoomX; wave-like Flyplate; release fall 2027; price not announced; Nike confirmed pictured shoe is a prototype","source":"https://www.complex.com/sneakers/a/victor-deng/nike-vaporfly-5-everything-you-need-to-know","ts":"2026-11-16"},
+  {"claim":"Nike says finished shoe available autumn 2027; ZoomX LT 17% lighter than standard ZoomX with 8% more energy return (Nike claim); announced as Vaporfly nears 10th anniversary; pricing and full specs not announced","source":"https://www.t3.com/active/running/nike-vaporfly-5-announcement-1126","ts":"2026-11-16T14:00Z"}
+ ],
+ "caption": "NEWS: Nike unveils the Vaporfly 5\n\nNike revealed a prototype of the Vaporfly 5 with a two-layer ZoomX midsole (ZoomX LT on top, which Nike says is 17% lighter with 8% more energy return) and a new wave-shaped plate. Release is planned for fall 2027; price not announced. As of 17 Nov 2026.\n\nSource: Complex, T3\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #vaporfly5 #nike #supershoes"
+}
