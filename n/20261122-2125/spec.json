@@ -1,0 +1,25 @@
+{
+ "date": "22 NOV 2026",
+ "title": "Balser runs *across America* in record time",
+ "hook": "Cameron Balser beats the 2016 coast-to-coast record by 13h 45m.",
+ "icon": "globe",
+ "seed": 5,
+ "category": "RECORDS & RESULTS",
+ "accent": "#FFB000",
+ "accentDeep": "#B37A00",
+ "hue": -31,
+ "kicker": "NEWS · RECORDS & RESULTS",
+ "slides": [
+  {"label": "What happened", "h": "*San Francisco to New York* on foot", "c": "Indiana ultrarunner Cameron Balser reached New York City Hall on 20 Nov, setting a new Trans America record.", "icon": "runner"},
+  {"label": "The numbers", "h": "*41 days*, 16 h 45 min", "stat": ["3,067 mi", "San Francisco to NYC"], "c": "Balser averaged about 73.6 miles a day, beating Pete Kostelnick's 2016 mark of 42d 6h 30m.", "icon": "stopwatch"},
+  {"label": "Why it matters", "h": "A record that stood *10 years*", "c": "Kostelnick's 2016 time had lasted a decade. Balser's run was a supported attempt called \"Breaking 42\".", "icon": "laurel"}
+ ],
+ "sources": ["iRunFar, 20 Nov 2026", "Marathon Handbook, 22 Nov 2026"],
+ "story": "balser-trans-america-record-2026",
+ "caption": "NEWS: Cameron Balser breaks the Trans America run record\n\nUltrarunner @camerondeanbalser ran 3,067 miles from San Francisco City Hall to New York City Hall in 41 days, 16 hours and 45 minutes, finishing 20 Nov 2026 and beating Pete Kostelnick's 2016 record by 13h 45m (as of 22 Nov, 21:15 CET).\nSource: iRunFar, Marathon Handbook\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #transamerica #ultrarunning #fkt",
+ "facts": [
+  {"claim": "41d 16h 45m, 3,067 miles, SF City Hall (5:00 PDT 10 Oct) to NYC City Hall (23:45 EST 20 Nov); previous record Kostelnick 2016 42d 6h 30m, beaten by 13h 45m; avg 73.61 mi/day", "source": "https://www.irunfar.com/cameron-balser-trans-america-run-speed-record-breaking-42-2026", "timestamp": "2026-11-21T05:01Z"},
+  {"claim": "Same result; supported FKT 'Breaking 42'; Balser 35, Indiana", "source": "https://marathonhandbook.com/cameron-balser-run-across-america-record/", "timestamp": "2026-11-22T06:50Z"},
+  {"claim": "Official site confirms finish and handle @camerondeanbalser", "source": "https://camerondeanbalser.com/", "timestamp": "2026-11-22T20:15Z"}
+ ]
+}
