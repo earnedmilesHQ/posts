@@ -1,0 +1,64 @@
+{
+ "date": "30 NOV 2026",
+ "title": "World Athletics crowns *dos Santos and Russell*",
+ "hook": "Both hurdlers broke world records in Zurich and won Athlete of the Year.",
+ "icon": "trophy",
+ "seed": 7,
+ "category": "RECORDS & RESULTS",
+ "accent": "#FFB000",
+ "accentDeep": "#B37A00",
+ "hue": -31,
+ "kicker": "NEWS · RECORDS & RESULTS",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "Awards night in *Monaco*",
+   "c": "Alison dos Santos (BRA) and Masai Russell (USA) were named World Athletes of the Year on 29 Nov. Both were unbeaten in 2026.",
+   "icon": "podium"
+  },
+  {
+   "label": "The numbers",
+   "h": "Two *world records*",
+   "stat": [
+    "1:59:30",
+    "Sawe, London Marathon"
+   ],
+   "c": "Dos Santos ran 45.80 and Russell 12.09 in Zurich. Sabastian Sawe's sub-2 London Marathon won the new Moment of the Year.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "A year of *record-breaking*",
+   "c": "Sawe finished second in the men's vote, ahead of Duplantis. Rising Stars: Cooper Lutkenhaus and Yan Ziyi.",
+   "icon": "laurel"
+  }
+ ],
+ "sources": [
+  "World Athletics, 29 Nov 2026",
+  "Tournaments.com, 30 Nov 2026"
+ ],
+ "story": "wa-awards-2026",
+ "facts": [
+  {
+   "claim": "Dos Santos and Russell named World Athletes of the Year, ceremony Monaco 29 Nov 2026; both unbeaten in 2026",
+   "source": "https://worldathletics.org/awards/news/dos-santos-russell-2026-world-athletes-of-the-year",
+   "as_of": "2026-11-29"
+  },
+  {
+   "claim": "Dos Santos 400mH world record 45.80 in Zurich; Russell 100mH world record 12.09 in Zurich",
+   "source": "https://worldathletics.org/awards/news/dos-santos-russell-2026-world-athletes-of-the-year",
+   "as_of": "2026-11-29"
+  },
+  {
+   "claim": "Sawe 1:59:30 London Marathon won Moment of the Year (fan vote); Sawe 2nd in men's standings ahead of Duplantis",
+   "source": "https://worldathletics.org/awards/news/dos-santos-russell-2026-world-athletes-of-the-year ; https://www.tournaments.com/news/sawe-london-marathon-world-athletics-moment-year-2026-11-30",
+   "as_of": "2026-11-30T09:02Z"
+  },
+  {
+   "claim": "Rising Stars Lutkenhaus and Yan Ziyi",
+   "source": "https://worldathletics.org/awards/news/dos-santos-russell-2026-world-athletes-of-the-year",
+   "as_of": "2026-11-29"
+  }
+ ],
+ "caption": "NEWS: World Athletics names dos Santos and Russell Athletes of the Year\n\nAlison dos Santos (BRA) and Masai Russell (USA), both world-record setters in Zurich this season, won the World Athletics Awards on 29 Nov; Sabastian Sawe's 1:59:30 London Marathon took Moment of the Year (as of 30 Nov, 13:30 CET).\nSource: World Athletics, Tournaments.com\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #worldathletics #athleticsawards #marathon"
+}
