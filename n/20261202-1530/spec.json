@@ -1,0 +1,59 @@
+{
+ "date": "2 DEC 2026",
+ "title": "*Sawe* out with stress fractures",
+ "hook": "The sub-2 marathon record holder has no return date.",
+ "icon": "megaphone",
+ "seed": 11,
+ "category": "HYPE",
+ "accent": "#A56BFF",
+ "accentDeep": "#7249B3",
+ "hue": 192,
+ "kicker": "NEWS · HYPE",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "Fractures in *both shins*",
+   "c": "Sabastian Sawe's agent Eric Lilot confirmed stress fractures in both tibias, one worse than the other. It came out at the World Athletics Awards on 29 Nov.",
+   "icon": "megaphone"
+  },
+  {
+   "label": "The numbers",
+   "h": "Recovery with *no timeline*",
+   "stat": [
+    "No date",
+    "Return to racing"
+   ],
+   "c": "Sawe is limited to stationary bike training. His agent had hoped for a spring 2027 marathon, but nothing is confirmed.",
+   "icon": "calendar"
+  },
+  {
+   "label": "Why it matters",
+   "h": "The *1:59:30* man is sidelined",
+   "c": "Sawe ran the first sub-2 marathon in London on 26 Apr 2026. He must recover before planning his 2027 season.",
+   "icon": "stopwatch"
+  }
+ ],
+ "sources": [
+  "Canadian Running Magazine, 1 Dec 2026",
+  "Olympics.com, 1-2 Dec 2026"
+ ],
+ "story": "sawe-stress-fractures-2026-12",
+ "facts": [
+  {
+   "claim": "Stress fractures in both tibias, one more severe; confirmed by agent Eric Lilot (to AFP) and revealed at World Athletics Awards, Monaco, Sun 29 Nov 2026",
+   "source": "https://runningmagazine.ca/the-scene/marathon-world-record-holder-sabastian-sawe-reveals-fractures-in-both-legs/",
+   "as_of": "2026-12-01T15:34Z"
+  },
+  {
+   "claim": "No return timeline; limited to stationary bike; agent earlier hoped for spring 2027 marathon; Sawe needs to recover before planning season",
+   "source": "https://runningmagazine.ca/the-scene/marathon-world-record-holder-sabastian-sawe-reveals-fractures-in-both-legs/ ; https://fatmarathoner.com/sabastian-sawe-injury/ (2 Dec 2026, read) ; Olympics.com headline 'unable to give injury return date ... focuses on indoor training' (page blocked for fetch, headline only)",
+   "as_of": "2026-12-02"
+  },
+  {
+   "claim": "Sawe won London Marathon 26 Apr 2026 in 1:59:30, first sub-2 marathon",
+   "source": "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon",
+   "as_of": "2026-04-26"
+  }
+ ],
+ "caption": "NEWS: Sabastian Sawe sidelined with stress fractures in both shins\n\nThe marathon world record holder (1:59:30, London 2026) has stress fractures in both tibias, his agent confirmed at the World Athletics Awards on 29 Nov. He has no return date and is limited to stationary bike training (as of 2 Dec, 15:30 CET).\nSource: Canadian Running Magazine, Olympics.com\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #sabastiansawe #marathon #worldathletics"
+}
