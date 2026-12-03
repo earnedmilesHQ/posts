@@ -82,5 +82,12 @@
   "status": "pending",
   "note": "Reveal posted in n/20261203-1030; needs official source for a release post",
   "post_folder": "n/20261203-1030"
+ },
+ {
+  "id": "wser-2027-lottery",
+  "what": "Western States 100 2027 entry lottery draw, Auburn CA, 5 Dec 08:00 PST (expected to end ~11:00 PST); race 26-27 Jun 2027",
+  "date_time_prague": "2026-12-05T17:00:00+01:00",
+  "source_url": "https://www.wser.org/",
+  "status": "pending"
  }
 ]
