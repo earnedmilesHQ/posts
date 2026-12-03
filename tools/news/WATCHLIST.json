@@ -41,5 +41,20 @@
   "status": "posted",
   "post_folder": "n/20261112-2145",
   "note": "Race-day RESULT post due 6 Dec (official race source needed)"
+ },
+ {
+  "id": "berlin-2027-results",
+  "what": "Berlin Marathon 2027 lottery results emailed 3 Dec; fee charged from 4 Dec",
+  "date_time_prague": "2026-12-03",
+  "source_url": "https://www.generali-berlin-marathon.com/en/registration/run",
+  "status": "posted",
+  "post_folder": "n/20261203-0730"
+ },
+ {
+  "id": "chicago-2027-drawing",
+  "what": "Chicago Marathon 2027 general drawing results 8 Dec; verify on official page",
+  "date_time_prague": "2026-12-08",
+  "source_url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/09/bank-of-america-chicago-distance-series-details-ways-to-secure-e.html",
+  "status": "pending"
  }
 ]

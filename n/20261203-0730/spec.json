@@ -1,0 +1,65 @@
+{
+ "date": "3 DEC 2026",
+ "title": "Berlin 2027 *lottery results* day",
+ "hook": "Every entrant gets an email on 3 Dec.",
+ "icon": "calendar",
+ "seed": 7,
+ "category": "REGISTRATION",
+ "accent": "#4D8DFF",
+ "accentDeep": "#3162B3",
+ "hue": 146,
+ "kicker": "NEWS · REGISTRATION",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "The *draw results* are due",
+   "c": "The Berlin Marathon emails its 2027 lottery results on 3 Dec, to everyone who entered.",
+   "icon": "megaphone"
+  },
+  {
+   "label": "Key dates",
+   "h": "Mark these *dates*",
+   "stat": [
+    "4 Dec",
+    "Fee charging starts"
+   ],
+   "c": "Drawn runners pay €215, collected by Adyen. Race day is Sunday 26 Sep 2027.",
+   "icon": "calendar"
+  },
+  {
+   "label": "What to do",
+   "h": "Check your *inbox*",
+   "c": "Emails go out over the day, so yours may arrive later. Check spam. If the charge fails, add another payment method in your account.",
+   "icon": "bib"
+  }
+ ],
+ "sources": [
+  "Berlin Marathon official site",
+  "Marathon Handbook, 1 Oct 2026",
+  "As of 3 Dec, 05:20 CET"
+ ],
+ "story": "berlin-marathon-2027-lottery-results",
+ "facts": [
+  {
+   "claim": "All entrants receive lottery results by email on 3 Dec 2026; fee 215 EUR charged only if assigned, processed by Adyen from 4 Dec 2026",
+   "source": "https://www.generali-berlin-marathon.com/en/registration/run",
+   "as_of": "read 3 Dec 2026 05:20 CET"
+  },
+  {
+   "claim": "Race date 26 Sep 2027; emails go out over the course of a day, check spam; failed charge: add another payment method in account",
+   "source": "https://www.generali-berlin-marathon.com/en/preparation/faq",
+   "as_of": "read 3 Dec 2026 05:20 CET"
+  },
+  {
+   "claim": "Results emailed 3 Dec; ballot ran 1 Oct to 12 Nov",
+   "source": "https://marathonhandbook.com/berlin-marathon-2027-lottery/",
+   "as_of": "2026-10-01"
+  },
+  {
+   "claim": "Official Instagram @berlinmarathon",
+   "source": "https://www.generali-berlin-marathon.com/en/",
+   "as_of": "read 3 Dec 2026"
+  }
+ ],
+ "caption": "NEWS: Berlin Marathon 2027 lottery results land today\n\nEveryone who entered the ballot gets an email on 3 Dec; drawn runners are charged €215 from 4 Dec, and race day is 26 Sep 2027 (as of 3 Dec, 05:20 CET). Emails go out over the day, so check your spam folder too.\nSource: Berlin Marathon official site, Marathon Handbook\n\n@berlinmarathon\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #berlinmarathon #marathon #marathonlottery"
+}
