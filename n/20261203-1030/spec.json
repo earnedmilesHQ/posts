@@ -1,0 +1,69 @@
+{
+ "date": "3 DEC 2026",
+ "title": "Saucony reveals the *Endorphin Zenith*",
+ "hook": "A *$400* race shoe, due February 2027.",
+ "icon": "shoe2",
+ "seed": 31,
+ "category": "DROPS & SHOES",
+ "accent": "#FF3DCB",
+ "accentDeep": "#A82889",
+ "hue": 241,
+ "kicker": "NEWS · DROPS & SHOES",
+ "slides": [
+  {
+   "label": "What dropped",
+   "h": "A new *race-day* shoe",
+   "c": "The Endorphin Zenith has been revealed as Saucony's new top-end racer. First reviews landed on 2 December.",
+   "icon": "shoe2"
+  },
+  {
+   "label": "Key details",
+   "h": "Built to *race*",
+   "stat": [
+    "$400",
+    "US launch price"
+   ],
+   "c": "39.5 mm heel, 33.5 mm forefoot, 6 mm drop. IncrediLYTE PEBA-based foam, carbon plate, Vibram rubber. Release: February 2027.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it's hyped",
+   "h": "Seriously *light*",
+   "c": "RoadTrailRun lists about 152 g in US men's 9. The stack stays under the 40 mm road racing limit.",
+   "icon": "flame"
+  }
+ ],
+ "sources": [
+  "RoadTrailRun, 2 Dec 2026",
+  "Meta Endurance, 2 Dec 2026"
+ ],
+ "story": "saucony-endorphin-zenith-reveal",
+ "facts": [
+  {
+   "claim": "$400; releases February 2027; ~152 g US M9; 39.5/33.5 mm, 6 mm drop; IncrediLYTE PEBA foam; carbon plates; Vibram outsole",
+   "source": "https://www.roadtrailrun.com/2026/12/saucony-endorphin-zenith-multi-tester.html",
+   "ts": "2026-12-02"
+  },
+  {
+   "claim": "Saucony just announced the pinnacle race-day shoe; $400; February 2027; IncrediLYTE; carbon plate; Vibram",
+   "source": "https://meta-endurance.com/saucony-endorphin-zenith-preview-2027-sauconys-141g-pinnacle-racer/",
+   "ts": "2026-12-02"
+  },
+  {
+   "claim": "Retail listing $399.95, coming soon, February 2027, two-layer PEBA foam, carbon plate with side wings",
+   "source": "https://www.runningwarehouse.com/Saucony_Endorphin_Zenith/descpage-SEZ01.html",
+   "ts": "read 2026-12-03 09:30 CET"
+  },
+  {
+   "claim": "40 mm is the World Athletics maximum sole thickness for road racing shoes",
+   "source": "https://worldathletics.org/news/press-release/modified-rules-shoes",
+   "ts": "2020-01-31"
+  },
+  {
+   "claim": "Official Instagram handle @saucony",
+   "source": "https://www.saucony.com/en/endorphin-shoes/",
+   "ts": "read 2026-12-03"
+  }
+ ],
+ "caption": "NEWS: Saucony's new Endorphin Zenith super shoe is revealed\n\nSaucony's new race-day shoe has a PEBA-based IncrediLYTE midsole, a carbon plate and a $400 price, with release set for February 2027 (as of 3 Dec, 09:30 CET).\nSource: RoadTrailRun, Meta Endurance\n\n@saucony\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #saucony #supershoes #endorphinzenith"
+}

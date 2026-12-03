@@ -73,5 +73,14 @@
   "status": "pending",
   "note": "Unveil posted in n/20261203-0900; only repost if release is newsworthy",
   "post_folder": "n/20261203-0900"
+ },
+ {
+  "id": "saucony-endorphin-zenith-release",
+  "what": "Saucony Endorphin Zenith release ($400), media say 1 Feb 2027; retailer lists 15 Feb; no official Saucony page yet",
+  "date_time_prague": "2027-02-01",
+  "source_url": "https://www.saucony.com/en/endorphin/",
+  "status": "pending",
+  "note": "Reveal posted in n/20261203-1030; needs official source for a release post",
+  "post_folder": "n/20261203-1030"
  }
 ]
