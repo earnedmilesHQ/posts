@@ -1,0 +1,69 @@
+{
+ "date": "3 DEC 2026",
+ "title": "Salomon unveils the *SLR Max*",
+ "hook": "59 mm of heel foam and no plate. Due January 2027.",
+ "icon": "shoe",
+ "seed": 23,
+ "category": "DROPS & SHOES",
+ "accent": "#FF3DCB",
+ "accentDeep": "#A82889",
+ "hue": 241,
+ "kicker": "NEWS · DROPS & SHOES",
+ "slides": [
+  {
+   "label": "What dropped",
+   "h": "S/LAB *SLR Max*",
+   "c": "Salomon has unveiled a max-cushion road shoe built for the weekly long run. It is listed as coming soon.",
+   "icon": "shoe"
+  },
+  {
+   "label": "Key details",
+   "h": "A *very tall* stack",
+   "stat": [
+    "59 mm",
+    "heel stack height"
+   ],
+   "c": "51 mm forefoot, 8 mm drop, dual-layer optiFOAM² and no plate. About 315 g in US men's 9. US price: $230.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it's hyped",
+   "h": "Far past the *40 mm* mark",
+   "c": "At 59 mm it is well over the 40 mm road racing limit, so it is a training shoe. Release is expected mid-January 2027.",
+   "icon": "flame"
+  }
+ ],
+ "sources": [
+  "Salomon official site, as of 3 Dec 2026",
+  "Believe in the Run, 2 Dec 2026"
+ ],
+ "story": "salomon-slab-slr-max-unveil",
+ "facts": [
+  {
+   "claim": "US price $230, coming soon, stack 59 mm heel / 51 mm forefoot, 8 mm drop, optiFOAM2 midsole, cushioned road shoe",
+   "source": "https://www.salomon.com/en-us/product/s-lab-slr-max-li1767",
+   "ts": "read 2026-12-03 08:20 CET"
+  },
+  {
+   "claim": "Listed on Salomon upcoming launch calendar for 13 January 2027 (Canada, 290 price)",
+   "source": "https://www.salomon.com/en-ca/c/launch-calendar/upcoming",
+   "ts": "read 2026-12-03 08:20 CET"
+  },
+  {
+   "claim": "First look; $230 in January 2027; 59/51 mm; 315 g US M9; dual-density OptiFoam2",
+   "source": "https://believeintherun.com/articles/salomon-s-lab-slr-max-first-look/",
+   "ts": "2026-12-02"
+  },
+  {
+   "claim": "No plate; 'premium road shoe for the weekly long run'; 315 g; release 14 January",
+   "source": "https://frontpacksports.com/salomon-slab-slr-max-max-stack-long-run-shoe/",
+   "ts": "2026-12-02"
+  },
+  {
+   "claim": "40 mm is the World Athletics maximum sole thickness for road racing shoes",
+   "source": "https://worldathletics.org/news/press-release/modified-rules-shoes",
+   "ts": "2020-01-31"
+  }
+ ],
+ "caption": "NEWS: Salomon unveils the S/LAB SLR Max\n\nSalomon's new max-cushion long-run shoe has a 59 mm heel stack, 51 mm forefoot, no plate and a US price of $230, with release expected in mid-January 2027 (as of 3 Dec, 08:15 CET).\nSource: Salomon official site, Believe in the Run\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #salomon #runningshoes #maxcushion"
+}

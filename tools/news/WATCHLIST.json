@@ -56,5 +56,21 @@
   "date_time_prague": "2026-12-08",
   "source_url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/09/bank-of-america-chicago-distance-series-details-ways-to-secure-e.html",
   "status": "pending"
+ },
+ {
+  "id": "valencia-marathon-2026-race",
+  "what": "Valencia Marathon 6 Dec 2026: results, possible world records (EUR 1m bonus), Ngetich debut",
+  "date_time_prague": "2026-12-06",
+  "source_url": "https://www.valenciaciudaddelrunning.com/en/kejelcha-tesfay-lead-elite-lineup-big-ambitions-valencia-marathon-2026/",
+  "status": "pending",
+  "note": "Post RESULT right after the finish; verify start time and results on official source"
+ },
+ {
+  "id": "salomon-slr-max-release",
+  "what": "Salomon S/LAB SLR Max release (official launch calendar: 13 Jan 2027; media: 14 Jan)",
+  "date_time_prague": "2027-01-13",
+  "source_url": "https://www.salomon.com/en-ca/c/launch-calendar/upcoming",
+  "status": "pending",
+  "note": "Unveil posted in n/20261203-0900; only repost if release is newsworthy"
  }
 ]
