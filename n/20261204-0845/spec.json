@@ -1,0 +1,59 @@
+{
+ "date": "4 DEC 2026",
+ "title": "Valencia: *€1 million* record bid",
+ "hook": "Sunday's women's field takes aim at *2:09:56*.",
+ "icon": "stopwatch",
+ "seed": 41,
+ "category": "LIVE",
+ "accent": "#FF4A2E",
+ "accentDeep": "#B33320",
+ "hue": -64,
+ "kicker": "NEWS · LIVE",
+ "slides": [
+  {
+   "label": "The attempt",
+   "h": "A shot at the *world record*",
+   "c": "Fotyen Tesfay, course record holder Joyciline Jepkosgei and debutant Agnes Ngetich race on Sunday 6 Dec, 08:15 CET.",
+   "icon": "runner"
+  },
+  {
+   "label": "The numbers",
+   "h": "The gap to *close*",
+   "stat": [
+    "55 sec",
+    "Tesfay best vs WR"
+   ],
+   "c": "World record: 2:09:56. Tesfay's best: 2:10:51. A woman who breaks the record in Valencia earns a €1 million bonus.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Fast course, *big debut*",
+   "c": "Ngetich runs her first marathon. In the men's race, defending champion John Korir is out injured. Kenenisa Bekele is on the entry list.",
+   "icon": "trophy"
+  }
+ ],
+ "sources": [
+  "World Athletics, 3 Dec 2026",
+  "World-Track, 26 Nov 2026"
+ ],
+ "story": "valencia-marathon-2026-preview-wr-bid",
+ "facts": [
+  {
+   "claim": "Race Sunday 6 Dec; entries incl. Tesfay 2:10:51, Jepkosgei 2:14:00, Ngetich debut, Bekele on list",
+   "source": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/ngetich-tesfay-jepkosgei-korir-bekele-valencia-marathon-2026",
+   "ts": "2026-12-03"
+  },
+  {
+   "claim": "Start 08:15 CET; EUR 1m bonus (Trinidad Alfonso Foundation) for a woman breaking 2:09:56; Korir withdrew injured (announced 23 Nov)",
+   "source": "https://world-track.org/2026/11/valencia-marathon-2026-preview-how-to-watch/",
+   "ts": "2026-11-26"
+  },
+  {
+   "claim": "Women's WR 2:09:56; Jepkosgei is defending champion and course record holder 2:14:00",
+   "source": "https://marathonhandbook.com/valencia-marathon-2026-elite-fields-world-record/",
+   "ts": "2026-11-18"
+  }
+ ],
+ "caption": "NEWS: €1 million on the line for a women's marathon world record in Valencia\n\nFotyen Tesfay, course record holder Joyciline Jepkosgei and debutant Agnes Ngetich race on Sunday 6 Dec at 08:15 CET; the world record is 2:09:56 and Tesfay's best is 2:10:51. Men's defending champion John Korir has withdrawn injured (as of 4 Dec, 08:30 CET).\nSource: World Athletics, World-Track\n\nRace: @maratonvalencia\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #valenciamarathon #marathon #worldrecord"
+}
