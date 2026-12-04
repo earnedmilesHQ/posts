@@ -60,10 +60,10 @@
  {
   "id": "valencia-marathon-2026-race",
   "what": "Valencia Marathon 6 Dec 2026: results, possible world records (EUR 1m bonus), Ngetich debut",
-  "date_time_prague": "2026-12-06",
+  "date_time_prague": "2026-12-06T08:15:00+01:00",
   "source_url": "https://www.valenciaciudaddelrunning.com/en/kejelcha-tesfay-lead-elite-lineup-big-ambitions-valencia-marathon-2026/",
   "status": "pending",
-  "note": "Post RESULT right after the finish; verify start time and results on official source"
+  "note": "Preview (EUR 1m WR bonus) posted in n/20261204-0845; Korir and Kejelcha withdrawn. Start 08:15 CET. Post RESULT right after the finish; verify on official source"
  },
  {
   "id": "salomon-slr-max-release",
@@ -89,5 +89,13 @@
   "date_time_prague": "2026-12-05T17:00:00+01:00",
   "source_url": "https://www.wser.org/",
   "status": "pending"
+ },
+ {
+  "id": "nike-gyakusou-global-2026",
+  "what": "Nike x Undercover Gyakusou global release 11 Dec (early drop 3 Dec at Undercover/DSML London/Shanghai); apparel, Alphafly 4 SP, Vomero Plus SP",
+  "date_time_prague": "2026-12-11T09:00:00+01:00",
+  "source_url": "https://about.nike.com/en/newsroom/releases/nike-gyakusou-returns-to-challenge-what-performance-running-looks-like-next",
+  "status": "pending",
+  "note": "Exact drop time TBC; media (Sneaker Bar Detroit) list $275 Alphafly 4, $185 Vomero Plus. Send drop email when posting"
  }
 ]
