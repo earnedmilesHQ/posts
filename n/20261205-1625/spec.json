@@ -1,0 +1,60 @@
+{
+ "date": "5 DEC 2026",
+ "title": "Western States *lottery day*",
+ "hook": "The 2027 draw starts today at *17:00 CET*.",
+ "icon": "hill",
+ "seed": 11,
+ "category": "REGISTRATION",
+ "accent": "#4D8DFF",
+ "accentDeep": "#3162B3",
+ "hue": 146,
+ "kicker": "NEWS · REGISTRATION",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "The *2027 draw* is today",
+   "c": "Western States 100 holds its entry lottery in Auburn, California. It starts at 8:00 PST and should finish by 11:00.",
+   "icon": "megaphone"
+  },
+  {
+   "label": "Key dates",
+   "h": "The *odds* are steep",
+   "stat": [
+    "11,618",
+    "Entrants on list"
+   ],
+   "c": "They hold 118,618 tickets. The race has 369 starting places, 259 of them via the lottery. Race: 26-27 June 2027.",
+   "icon": "calendar"
+  },
+  {
+   "label": "How to follow",
+   "h": "Watch it *live*",
+   "c": "Names appear at lottery.wser.org, with video on the WSER YouTube channel. 75 more names form the wait list. Picked? You have ten days to register.",
+   "icon": "bib"
+  }
+ ],
+ "sources": [
+  "Western States official: 2027 lottery statistics",
+  "Western States official: entrant list, 4 Dec",
+  "As of 5 Dec, 16:20 CET"
+ ],
+ "story": "western-states-2027-lottery-draw",
+ "facts": [
+  {
+   "claim": "Draw 5 Dec 2026 from 8:00 PST, expected to finish by 11:00; Placer High School, Auburn CA; video on WSER YouTube from 7:00 PST; names live at lottery.wser.org; 369 starters, 110 automatic, 259 lottery spots (256 drawn + 3 audience), 75 wait list",
+   "source": "https://www.wser.org/2026/12/02/2027-lottery-statistics/",
+   "as_of": "published 2 Dec 2026, read 5 Dec 16:20 CET"
+  },
+  {
+   "claim": "11,618 entrants, 118,618 tickets",
+   "source": "https://www.wser.org/lottery2027.html",
+   "as_of": "last updated 4 Dec 2026 06:43"
+  },
+  {
+   "claim": "Race 26-27 June 2027; selected entrants have ten days to register; official Instagram @wser",
+   "source": "https://www.wser.org/entry-process/",
+   "as_of": "read 5 Dec 16:20 CET"
+  }
+ ],
+ "caption": "NEWS: The Western States 100 lottery for 2027 is drawn today\n\nThe draw in Auburn, California starts at 17:00 CET (8:00 PST) and should finish around 20:00 CET; the official entrant list shows 11,618 entrants with 118,618 tickets (as of 5 Dec, 16:20 CET). Names appear live at lottery.wser.org.\nSource: Western States Endurance Run official site (lottery statistics and entrant list)\n\n@wser\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #westernstates100 #ultrarunning #trailrunning"
+}
