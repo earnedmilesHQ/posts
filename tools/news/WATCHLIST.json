@@ -106,5 +106,20 @@
   "status": "pending",
   "note": "Unveil preview posted 4 Dec in n/20261204-1326 (media sources: The Sole Supplier, Modern Athlete; GBP 130/210 reported). On 12 Dec post again only if newsworthy and after verifying on an official PUMA/Represent page; send drop email then",
   "post_folder": "n/20261204-1326"
+ },
+ {
+  "id": "menon-iss-memphis-result",
+  "what": "NASA astronaut Anil Menon's St. Jude Memphis Marathon run on the ISS, 5 Dec: post result only if NASA/St. Jude confirms the finish and it is newsworthy (preview posted)",
+  "date_time_prague": "2026-12-05T20:00:00+01:00",
+  "source_url": "https://www.stjude.org/marathon",
+  "status": "pending",
+  "post_folder": "n/20261205-0215"
+ },
+ {
+  "id": "euro-xc-2026",
+  "what": "SPAR European Cross Country Championships, Belgrade, 13 Dec: results",
+  "date_time_prague": "2026-12-13",
+  "source_url": "https://www.european-athletics.com/stories/ndikumwenayo-leads-spanish-charge-for-historic-hat-trick-of-titles-in-belgrade",
+  "status": "pending"
  }
 ]
