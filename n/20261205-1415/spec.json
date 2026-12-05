@@ -1,0 +1,64 @@
+{
+ "date": "5 DEC 2026",
+ "title": "*Knighton* doping ban upheld",
+ "hook": "The US sprinter's final appeal is dismissed. LA 2028 is gone.",
+ "icon": "megaphone",
+ "seed": 17,
+ "category": "HYPE",
+ "accent": "#A56BFF",
+ "accentDeep": "#7249B3",
+ "hue": 192,
+ "kicker": "NEWS · HYPE",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "Final appeal *dismissed*",
+   "c": "Switzerland's Federal Tribunal rejected Erriyon Knighton's appeal against his four-year doping ban, WADA announced this week.",
+   "icon": "megaphone"
+  },
+  {
+   "label": "The numbers",
+   "h": "Out until *July 2029*",
+   "stat": [
+    "4 years",
+    "Ban from 2025"
+   ],
+   "c": "He tested positive for a trenbolone metabolite in March 2024. The ban started in September 2025, with credit for time already served.",
+   "icon": "calendar"
+  },
+  {
+   "label": "Why it matters",
+   "h": "No *LA 2028* for Knighton",
+   "c": "A US panel had accepted that contaminated oxtail caused the result. CAS found that unproven. He is a two-time world 200 m medallist.",
+   "icon": "stopwatch"
+  }
+ ],
+ "sources": [
+  "Xinhua, 5 Dec 2026",
+  "Jamaica Gleaner, 4 Dec 2026"
+ ],
+ "story": "knighton-ban-upheld-swiss-tribunal-2026-12",
+ "facts": [
+  {
+   "claim": "Swiss Federal Tribunal dismissed Knighton's appeal; WADA announced it",
+   "source": "https://english.news.cn/20261205/0188b45ca51c4e7fb54f9c433f2a2cd0/c.html ; https://jamaica-gleaner.com/article/sports/20261204/tribunal-rejects-oxtail-defence-it-upholds-doping-ban-against-american",
+   "as_of": "2026-12-04/05"
+  },
+  {
+   "claim": "Positive test March 2024 (trenbolone metabolite); US panel accepted contaminated oxtail; WADA and World Athletics appealed; CAS found insufficient evidence; four-year ban September 2025",
+   "source": "https://jamaica-gleaner.com/article/sports/20261204/tribunal-rejects-oxtail-defence-it-upholds-doping-ban-against-american ; https://english.news.cn/20261205/0188b45ca51c4e7fb54f9c433f2a2cd0/c.html",
+   "as_of": "2026-12-04"
+  },
+  {
+   "claim": "Ban began 12 Sep 2025 with credit for provisional suspension, runs to early July 2029, misses LA 2028",
+   "source": "https://www.essentiallysports.com/olympic-news-us-olympian-forced-out-of-la-twenty-twenty-eight-as-cas-decision-confirms-four-year-suspension/ (4 Dec 2026) ; https://www.espn.ph/olympics/trackandfield/story/_/id/46232358/sprinter-erriyon-knighton-gets-4-year-ban-positive-doping-test (12 Sep 2025)",
+   "as_of": "2026-12-04"
+  },
+  {
+   "claim": "World 200 m bronze 2022, silver 2023",
+   "source": "https://en.wikipedia.org/wiki/Erriyon_Knighton ; https://www.espn.ph/olympics/trackandfield/story/_/id/46232358/sprinter-erriyon-knighton-gets-4-year-ban-positive-doping-test",
+   "as_of": "2026-12-05"
+  }
+ ],
+ "caption": "NEWS: Erriyon Knighton's four-year doping ban upheld\n\nSwitzerland's Federal Tribunal has dismissed the US sprinter's final appeal, WADA announced this week, so the ban imposed by the Court of Arbitration for Sport in September 2025 stands and runs until July 2029, past the LA 2028 Olympics (as of 5 Dec, 14:30 CET).\nSource: Xinhua, Jamaica Gleaner, ESPN (ban dates)\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #trackandfield #sprinting #antidoping"
+}
