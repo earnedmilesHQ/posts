@@ -1,0 +1,64 @@
+{
+ "date": "5 DEC 2026",
+ "title": "A *marathon* from space",
+ "hook": "Today an astronaut plans to run *42 km* in orbit.",
+ "icon": "globe",
+ "seed": 42,
+ "category": "LIVE",
+ "accent": "#FF4A2E",
+ "accentDeep": "#B33320",
+ "hue": -64,
+ "kicker": "NEWS · LIVE",
+ "slides": [
+  {
+   "label": "The attempt",
+   "h": "Memphis, run from *orbit*",
+   "c": "NASA astronaut Anil Menon plans to run the St. Jude Memphis Marathon on Saturday 5 Dec from the International Space Station.",
+   "icon": "runner"
+  },
+  {
+   "label": "The numbers",
+   "h": "The full *distance*",
+   "stat": [
+    "26.2 mi",
+    "On a treadmill"
+   ],
+   "c": "A harness pulls him onto the treadmill and bungee cords stop him floating away. He is about midway through an eight-month mission.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Rare company in *space*",
+   "c": "Suni Williams ran the Boston Marathon from the station in 2007 and Tim Peake ran London in 2016. As of 5 Dec, 02:30 CET.",
+   "icon": "trophy"
+  }
+ ],
+ "sources": [
+  "AP via ABC News, 4 Dec 2026",
+  "NASA astronaut profile, 5 Dec 2026"
+ ],
+ "story": "menon-iss-memphis-marathon-2026",
+ "facts": [
+  {
+   "claim": "Menon to run the full 26.2 mi St. Jude Memphis Marathon on the ISS treadmill with harness and bungees; midway through 8-month mission; Williams Boston 2007, Peake London 2016",
+   "source": "https://www.ksat.com/health/2026/12/04/nasa-astronaut-gears-up-to-run-a-marathon-on-the-space-station",
+   "ts": "2026-12-04 (AP, 17:47 UTC)"
+  },
+  {
+   "claim": "Same AP report",
+   "source": "https://abcnews.com/Technology/wireStory/nasa-astronaut-gears-run-marathon-space-station-138671116",
+   "ts": "2026-12-04 18:24 UTC"
+  },
+  {
+   "claim": "Race date Saturday 5 Dec 2026",
+   "source": "https://www.stjude.org/marathon",
+   "ts": "read 2026-12-05"
+  },
+  {
+   "claim": "Menon aboard ISS since July 2026 launch; Instagram @astro_anil",
+   "source": "https://www.nasa.gov/people/nasa-astronaut-anil-menon/",
+   "ts": "read 2026-12-05"
+  }
+ ],
+ "caption": "NEWS: A NASA astronaut plans to run the Memphis Marathon from space today\n\nAnil Menon intends to cover the full 26.2 miles (42 km) of the St. Jude Memphis Marathon on Saturday 5 Dec on the International Space Station's treadmill, held down by a harness and bungee cords (as of 5 Dec, 02:30 CET).\nSource: AP (via ABC News, KSAT), NASA\n\nAstronaut: @astro_anil\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #marathon #nasa #spacestation"
+}
