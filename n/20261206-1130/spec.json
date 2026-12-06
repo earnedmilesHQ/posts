@@ -1,0 +1,44 @@
+{
+ "date": "6 DEC 2026",
+ "title": "Ngetich wins *Valencia* debut",
+ "hook": "She ran *2:15:31* in her first marathon, short of the world record.",
+ "icon": "trophy",
+ "seed": 42,
+ "category": "RECORDS",
+ "accent": "#FFB000",
+ "accentDeep": "#B37A00",
+ "hue": -31,
+ "kicker": "NEWS · RECORDS & RESULTS",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "A *debut* win in Valencia",
+   "c": "Agnes Ngetich of Kenya won the women's race by 46 seconds. Tesfaye Deriba of Ethiopia won the men's race in 2:03:11.",
+   "icon": "trophy"
+  },
+  {
+   "label": "The numbers",
+   "h": "Fast, but off *record pace*",
+   "stat": ["2:15:31", "Ngetich's winning time"],
+   "c": "She and Fotyen Tesfay passed halfway near 1:04:55, on world record pace (2:09:56). Both slowed badly in the second half.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "No *€1 million* bonus",
+   "c": "The women's record stayed safe, so the bonus was not paid. Ngetich's 2:15:31 is reportedly the second-fastest women's marathon debut. Tesfay finished fifth in 2:18:09.",
+   "icon": "podium"
+  }
+ ],
+ "sources": [
+  "Marathon Handbook, 6 Dec 2026",
+  "K24 Digital, 6 Dec 2026"
+ ],
+ "story": "valencia-marathon-2026-result",
+ "facts": [
+  {"claim": "Ngetich won in 2:15:31 by 46s; Shauri 2nd 2:16:17, Kebede 3rd 2:16:27, Tesfay 5th 2:18:09; halfway ~1:04:55/1:04:56; second-fastest debut; WR 2:09:56 not broken", "source": "https://marathonhandbook.com/valencia-marathon-womens-results-ngetich/", "ts": "2026-12-06T09:50:35Z"},
+  {"claim": "Ngetich won debut in 2:15:31", "source": "https://k24.digital/sports/athletics/agnes-ngetich-wins-2026-valencia-marathon-how-much-she-is-set-to-earn", "ts": "2026-12-06T13:00 local"},
+  {"claim": "Men's winner Tesfaye Deriba 2:03:11", "source": "https://marathonhandbook.com/live/2026-valencia-marathon/", "ts": "2026-12-06T09:33:00Z"}
+ ],
+ "caption": "NEWS: Agnes Ngetich wins the Valencia Marathon on her debut in 2:15:31\n\nNgetich beat Magdalena Shauri by 46 seconds after going through halfway on world record pace (2:09:56); Tesfaye Deriba won the men's race in 2:03:11 (as of 6 Dec, 11:30 CET).\nSource: Marathon Handbook, K24 Digital\n\nRace: @maratonvalencia\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #valenciamarathon #marathon #agnesngetich"
+}
