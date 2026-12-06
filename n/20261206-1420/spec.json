@@ -1,0 +1,59 @@
+{
+ "date": "6 DEC 2026",
+ "title": "A *marathon* run in space",
+ "hook": "Astronaut Anil Menon finished *42 km* on the ISS.",
+ "icon": "globe",
+ "seed": 42,
+ "category": "LIVE",
+ "accent": "#FF4A2E",
+ "accentDeep": "#B33320",
+ "hue": -64,
+ "kicker": "NEWS \u00b7 LIVE",
+ "slides": [
+  {
+   "label": "The attempt",
+   "h": "Memphis, finished from *orbit*",
+   "c": "NASA astronaut Anil Menon ran the St. Jude Memphis Marathon on the International Space Station on Saturday 5 Dec, reports say.",
+   "icon": "runner"
+  },
+  {
+   "label": "The numbers",
+   "h": "The full *distance*",
+   "stat": [
+    "42.2 km",
+    "On a treadmill"
+   ],
+   "c": "Harness and bungee cords held him down in microgravity, midway through an eight-month mission. No finish time was reported.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Rare company in *space*",
+   "c": "Suni Williams ran Boston from the station in 2007 and Tim Peake ran London in 2016. Menon ran for St. Jude Children's Research Hospital. As of 6 Dec, 14:30 CET.",
+   "icon": "trophy"
+  }
+ ],
+ "sources": [
+  "Hindustan Times, 6 Dec 2026",
+  "News24 (citing AP), 6 Dec 2026"
+ ],
+ "story": "menon-iss-memphis-marathon-2026-result",
+ "caption": "NEWS: NASA astronaut Anil Menon ran a marathon on the space station\n\nMenon covered the 42.2 km of the St. Jude Memphis Marathon on the ISS treadmill on Saturday 5 Dec, reports say; no finish time was published (as of 6 Dec, 14:30 CET).\nSource: Hindustan Times, News24 (citing AP)\n\nAstronaut: @astro_anil\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #marathon #nasa #spacestation",
+ "facts": [
+  {
+   "claim": "Menon completed the 42.2 km marathon on the ISS treadmill on 5 Dec; midway through 8-month mission; Williams 2007 and Peake 2016 precedents; supports St. Jude",
+   "source": "https://www.newsminimalist.com/articles/nasa-astronaut-runs-marathon-on-space-station-treadmill-b64ff071 (Hindustan Times)",
+   "ts": "2026-12-06 08:01 UTC"
+  },
+  {
+   "claim": "Same; completion report attributed to AP; no finish time or record claim",
+   "source": "https://news24online.com/india/nasa-astronaut-anil-menon-creates-history-completes-42-2-km-marathon-in-space-during-iss-mission/960410",
+   "ts": "2026-12-06 15:09 IST"
+  },
+  {
+   "claim": "Plan and harness/bungee details",
+   "source": "https://abcnews.com/Technology/wireStory/nasa-astronaut-gears-run-marathon-space-station-138671116",
+   "ts": "2026-12-04"
+  }
+ ]
+}
