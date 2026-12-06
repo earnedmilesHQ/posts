@@ -1,0 +1,64 @@
+{
+ "date": "6 DEC 2026",
+ "title": "Parker breaks *CIM* course record",
+ "hook": "Kassie Parker and Acer Iverson both *won on debut* in Sacramento.",
+ "icon": "trophy",
+ "seed": 7,
+ "category": "RECORDS",
+ "accent": "#FFB000",
+ "accentDeep": "#B37A00",
+ "hue": -31,
+ "kicker": "NEWS · RECORDS & RESULTS",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "Two *debut* wins in Sacramento",
+   "c": "At the California International Marathon, also the USATF Marathon Championships, Kassie Parker won the women's race on her debut. Acer Iverson won the men's race.",
+   "icon": "podium"
+  },
+  {
+   "label": "The numbers",
+   "h": "A new *course record*",
+   "stat": [
+    "2:22:28",
+    "Parker, course record"
+   ],
+   "c": "Parker beat Molly Born's 2:24:09 from 2025. Iverson won in 2:08:37, 18 seconds ahead of CJ Albertson.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Fast *debuts*, big stage",
+   "c": "Allie Ostrander was second in 2:24:26, also on debut. The race is a qualifier for the 2028 US Olympic Team Trials. As of 6 Dec, 21:20 CET.",
+   "icon": "laurel"
+  }
+ ],
+ "sources": [
+  "USATF, 6 Dec 2026",
+  "World-Track, 6 Dec 2026"
+ ],
+ "story": "cim-2026-result",
+ "caption": "NEWS: Kassie Parker breaks the CIM course record on her marathon debut\n\nParker won the California International Marathon (also the USATF Marathon Championships) in 2:22:28, beating Molly Born's 2:24:09; Acer Iverson won the men's race in 2:08:37 (as of 6 Dec, 21:20 CET).\nSource: USATF, World-Track\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #marathon #californiainternationalmarathon #cim",
+ "facts": [
+  {
+   "claim": "Parker won in 2:22:28, course record, debut; Ostrander 2nd 2:24:26; Reed 3rd 2:24:47; USATF Marathon Championship",
+   "source": "https://www.usatf.org/news/2026/parker-iverson-win-usatf-marathon-title-in-distanc",
+   "ts": "2026-12-06"
+  },
+  {
+   "claim": "Parker 2:22:28 broke Born's 2:24:09 CR by 1:41; Iverson 2:08:37, Albertson 2:08:55, Sinclair 2:09:02 (headline typo lists 2:24:26 for Parker; body/table 2:22:28)",
+   "source": "https://world-track.org/2026/12/california-international-marathon-2026-results/",
+   "ts": "2026-12-06 17:57 UTC"
+  },
+  {
+   "claim": "Same top-3 men and women times",
+   "source": "https://khanlist.com/story/here-are-the-results-from-the-2026-california-international-5b874de6",
+   "ts": "2026-12-06 17:26 UTC"
+  },
+  {
+   "claim": "CIM is a 2028 Olympic Trials qualifier",
+   "source": "https://marathonjournal.com/final-2026-marathon-countdown/",
+   "ts": "2026-11-29"
+  }
+ ]
+}
