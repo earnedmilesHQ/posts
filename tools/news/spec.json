@@ -1,18 +1,59 @@
 {
- "date": "6 DEC 2026",
- "title": "Cheptegei wins his *first marathon*",
- "hook": "The 5,000m and 10,000m *world record holder* triumphs in Shanghai.",
- "icon": "trophy",
- "seed": 11,
+ "date": "7 DEC 2026",
+ "title": "*2:03:30*, but not an American record",
+ "hook": "US-born Yaseen Abdalla races for *Sudan*, so the mark counts there.",
+ "icon": "stopwatch",
+ "seed": 47,
  "category": "RECORDS",
  "accent": "#FFB000",
  "accentDeep": "#B37A00",
  "hue": -31,
  "kicker": "NEWS · RECORDS & RESULTS",
  "slides": [
-  {"label":"What happened","h":"A *first win* at last","c":"Joshua Cheptegei won the Shanghai Marathon on Sunday in hot, humid weather. He made his decisive move after 30 km.","icon":"podium"},
-  {"label":"The numbers","h":"Clear by *over a minute*","stat":["2:07:00","Cheptegei's winning time"],"c":"Samsom Amare was second in 2:08:02. Joyce Chepkemoi Tele won the women's race in 2:22:09.","icon":"stopwatch"},
-  {"label":"Why it matters","h":"Marathon number *five*","c":"The Olympic champion at 5,000m and 10,000m had not won any of his four earlier marathons. As of 7 Dec, 02:15 CET.","icon":"laurel"}
+  {
+   "label": "What happened",
+   "h": "Second in *Valencia*",
+   "c": "Abdalla ran 2:03:30 on Sunday 6 Dec, 19 seconds behind winner Tesfaye Deriba. It is a Sudanese national record.",
+   "icon": "podium"
+  },
+  {
+   "label": "The numbers",
+   "h": "Faster than the *US record*",
+   "stat": [
+    "1:13",
+    "faster than Mantz"
+   ],
+   "c": "Conner Mantz's official American record is 2:04:43. Abdalla's previous marathon best was 2:11:41 at the Paris Olympics.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Why it *doesn't count*",
+   "c": "American records require eligibility to represent the US. Abdalla was born there but has competed for Sudan since choosing it in 2022.",
+   "icon": "globe"
+  }
  ],
- "sources": ["World Athletics, 6 Dec 2026", "Marathon Handbook, 6 Dec 2026"]
+ "sources": [
+  "Marathon Handbook, 7 Dec 2026",
+  "EssentiallySports, 6 Dec 2026"
+ ],
+ "story": "abdalla-valencia-2026-20330",
+ "facts": [
+  {
+   "claim": "Abdalla 2:03:30, 2nd in Valencia on 6 Dec, 19s behind Deriba; Sudanese record; 1:13 faster than Mantz's AR 2:04:43; not an AR because he competes for Sudan; Paris 2024 2:11:41",
+   "source": "https://marathonhandbook.com/yaseen-abdalla-valencia-marathon-american-record/",
+   "ts": "2026-12-07T08:05Z"
+  },
+  {
+   "claim": "Same time, place, Sudanese record, not an AR, Paris 2:11:41",
+   "source": "https://www.essentiallysports.com/olympic-news-american-citizen-completes-youtube-promise-to-shatter-records-at-valencia-after-nine-years-of-training-online/",
+   "ts": "2026-12-06T18:42Z"
+  },
+  {
+   "claim": "US-born; chose to represent Sudan in 2022; AR requires eligibility to represent the US; Instagram @yaseenaabdalla",
+   "source": "https://marathonhandbook.com/yaseen-abdalla-valencia-marathon-american-record/",
+   "ts": "2026-12-07T08:05Z"
+  }
+ ],
+ "caption": "NEWS: Yaseen Abdalla runs 2:03:30 in Valencia, but it's not an American record\n\nThe US-born runner finished second on Sunday 6 Dec, 1:13 faster than the official American record of 2:04:43; because he competes for Sudan, it counts as a Sudanese record instead (as of 7 Dec, 10:15 CET).\nSource: Marathon Handbook, EssentiallySports\n\nAthlete: @yaseenaabdalla\nRace: @maratonvalencia\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #marathon #valenciamarathon #americanrecord"
 }
