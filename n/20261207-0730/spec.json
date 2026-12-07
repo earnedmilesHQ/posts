@@ -1,0 +1,54 @@
+{
+ "date": "6 DEC 2026",
+ "title": "Cheptegei wins his *first marathon*",
+ "hook": "The 5,000m and 10,000m *world record holder* triumphs in Shanghai.",
+ "icon": "trophy",
+ "seed": 11,
+ "category": "RECORDS",
+ "accent": "#FFB000",
+ "accentDeep": "#B37A00",
+ "hue": -31,
+ "kicker": "NEWS · RECORDS & RESULTS",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "A *first win* at last",
+   "c": "Joshua Cheptegei won the Shanghai Marathon on Sunday in hot, humid weather. He made his decisive move after 30 km.",
+   "icon": "podium"
+  },
+  {
+   "label": "The numbers",
+   "h": "Clear by *over a minute*",
+   "stat": [
+    "2:07:00",
+    "Cheptegei's winning time"
+   ],
+   "c": "Samsom Amare was second in 2:08:02. Joyce Chepkemoi Tele won the women's race in 2:22:09.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Marathon number *five*",
+   "c": "The Olympic champion at 5,000m and 10,000m had not won any of his four earlier marathons. As of 7 Dec, 02:15 CET.",
+   "icon": "laurel"
+  }
+ ],
+ "sources": [
+  "World Athletics, 6 Dec 2026",
+  "Marathon Handbook, 6 Dec 2026"
+ ],
+ "story": "shanghai-marathon-2026-result-cheptegei",
+ "caption": "NEWS: Joshua Cheptegei wins a marathon for the first time\n\nThe 5,000m and 10,000m world record holder won the Shanghai Marathon on Sunday 6 Dec in 2:07:00, in his fifth race at the distance; Joyce Chepkemoi Tele won the women's race in 2:22:09 (as of 7 Dec, 02:15 CET).\nSource: World Athletics, Marathon Handbook\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #marathon #shanghaimarathon #joshuacheptegei",
+ "facts": [
+  {
+   "claim": "Cheptegei 2:07:00, first marathon win, fifth marathon; Amare 2:08:02; Tele 2:22:09; hot and humid; move after 30 km; 5000m/10,000m world record holder and Olympic champion",
+   "source": "https://worldathletics.org/news/report/shanghai-marathon-2026-cheptegei-tele",
+   "ts": "2026-12-06"
+  },
+  {
+   "claim": "Same winners and times; first marathon win on fifth attempt",
+   "source": "https://marathonhandbook.com/shanghai-marathon-2026-results-cheptegei/",
+   "ts": "2026-12-06 16:00 UTC"
+  }
+ ]
+}
