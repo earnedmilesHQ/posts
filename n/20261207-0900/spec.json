@@ -1,0 +1,80 @@
+{
+ "date": "6 DEC 2026",
+ "title": "Wild weather hits *Japan's marathons*",
+ "hook": "Fukuoka *cancelled*, Naha stopped mid-race. Both on the same Sunday.",
+ "icon": "megaphone",
+ "seed": 7,
+ "category": "HYPE",
+ "accent": "#A56BFF",
+ "accentDeep": "#7249B3",
+ "hue": 192,
+ "kicker": "NEWS · HYPE",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "Fukuoka *called off*",
+   "c": "Heavy rain forced organisers to cancel the Fukuoka International Marathon about two hours before the start on 6 Dec.",
+   "icon": "newspaper"
+  },
+  {
+   "label": "The numbers",
+   "h": "A *first* since 1947",
+   "stat": [
+    "1947",
+    "Race's first edition"
+   ],
+   "c": "Fukuoka had never been cancelled before. In Naha, heat above 27°C stopped a race with a reported 28,000 starters.",
+   "icon": "calendar"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Heat *and* floods",
+   "c": "Naha had never stopped mid-race before. Fukuoka was a qualifier for Japan's Olympic marathon trial. As of 7 Dec, 08:30 CET.",
+   "icon": "globe"
+  }
+ ],
+ "sources": [
+  "Rikujyokyogi (Japan), 6 Dec 2026",
+  "NAHA Marathon official site, 6 Dec 2026",
+  "SBS News, 7 Dec 2026"
+ ],
+ "story": "japan-marathons-weather-2026-12-06",
+ "facts": [
+  {
+   "claim": "Fukuoka International Marathon cancelled about two hours before the start on 6 Dec due to heavy rain",
+   "url": "https://www.rikujyokyogi.co.jp/archives/224709",
+   "source_time": "2026-12-06 10:50 JST"
+  },
+  {
+   "claim": "First cancellation since the race began in 1947",
+   "url": "https://www.rikujyokyogi.co.jp/archives/224709",
+   "source_time": "2026-12-06 10:50 JST"
+  },
+  {
+   "claim": "Fukuoka was an MGC (Japan Olympic marathon trial) qualifying race",
+   "url": "https://world-today-journal.com/fukuoka-international-marathon-canceled-90-minutes-before-start-over-heavy-rain-landslide-risk",
+   "source_time": "2026-12-06"
+  },
+  {
+   "claim": "NAHA Marathon stopped mid-race (decided 12:30 local) because of the heat index and strain on medical services",
+   "url": "https://naha-marathon.jp/news/%E7%B7%8A%E6%80%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+   "source_time": "2026-12-06"
+  },
+  {
+   "claim": "First mid-race stoppage in NAHA Marathon history",
+   "url": "https://ryukyushimpo.jp/news/entry-5628934.html",
+   "source_time": "2026-12-06"
+  },
+  {
+   "claim": "Temperature above 27C",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87319",
+   "source_time": "2026-12-06"
+  },
+  {
+   "claim": "About 28,000 starters in Naha (reportedly)",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008880841",
+   "source_time": "2026-12-07"
+  }
+ ],
+ "caption": "NEWS: Wild weather hits two Japanese marathons on one day\n\nThe Fukuoka International Marathon was cancelled for the first time since it began in 1947 because of heavy rain, while the NAHA Marathon in Okinawa was stopped mid-race for the first time because of heat; reportedly about 28,000 runners had started (6 Dec, as of 7 Dec, 08:30 CET).\nSource: Rikujyokyogi, NAHA Marathon, SBS News\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #marathon #fukuokamarathon #nahamarathon"
+}
