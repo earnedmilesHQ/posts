@@ -1,0 +1,70 @@
+{
+ "category": "REGISTRATION",
+ "accent": "#4D8DFF",
+ "accentDeep": "#3162B3",
+ "hue": 146,
+ "kicker": "NEWS · REGISTRATION",
+ "date": "8 DEC 2026",
+ "title": "Chicago Marathon *draw results* land today",
+ "hook": "Applicants for 2027 get their answer by email today.",
+ "icon": "calendar",
+ "seed": 81,
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "It's *results day* for Chicago 2027",
+   "c": "Applicants are notified by email on Tuesday, 8 December, throughout the day, US Central Time. The race is on 10 October 2027.",
+   "icon": "megaphone"
+  },
+  {
+   "label": "Key dates",
+   "h": "Selected? Pay by *15 December*",
+   "stat": [
+    "15 Dec",
+    "Payment deadline, 11:59pm"
+   ],
+   "c": "That is US Central Time. Miss it and you lose the entry. The fee is $250 for US residents and $260 for others, plus processing.",
+   "icon": "calendar"
+  },
+  {
+   "label": "How to enter",
+   "h": "No luck? There are *other routes*",
+   "c": "You can still enter with select official charities or tour operators. Charity runners raise at least $2,500.",
+   "icon": "runner"
+  }
+ ],
+ "sources": [
+  "chicagomarathon.com (apply page and FAQ)",
+  "Bank of America release, 15 Sep 2026",
+  "As of 8 Dec 2026, 14:15 CET"
+ ],
+ "story": "chicago-marathon-2027-drawing-results-day",
+ "facts": [
+  {
+   "claim": "Applicants notified by email Tue 8 Dec, throughout the day",
+   "source": "https://www.chicagomarathon.com/apply/",
+   "source_timestamp": "page last modified 4 Dec 2026"
+  },
+  {
+   "claim": "Race date Sun 10 Oct 2027; fee $250 US / $260 non-US",
+   "source": "https://cdn.chicagomarathon.com/app/uploads/2026/09/14202638/091526_BACM-BAHM-BASS_2027-Event-Annmt-1.pdf",
+   "source_timestamp": "15 Sep 2026"
+  },
+  {
+   "claim": "Selected pay by 11:59pm CT Tue 15 Dec or lose the entry; processing fee applies",
+   "source": "https://www.chicagomarathon.com/event-info/event-faqs/",
+   "source_timestamp": "retrieved 7 Dec 2026 23:25 UTC"
+  },
+  {
+   "claim": "Not selected: select official charities or tour operators; charity minimum $2,500",
+   "source": "https://www.chicagomarathon.com/event-info/event-faqs/",
+   "source_timestamp": "retrieved 7 Dec 2026 23:25 UTC"
+  },
+  {
+   "claim": "Instagram @chimarathon",
+   "source": "https://www.chicagomarathon.com/",
+   "source_timestamp": "retrieved 7 Dec 2026"
+  }
+ ],
+ "caption": "NEWS: Chicago Marathon 2027 draw results land today\n\nApplicants are notified by email on Tuesday, 8 December, throughout the day (US Central Time); if you get in, pay by 15 December, 11:59pm CT, or you lose the entry (as of 8 Dec, 14:15 CET).\nSource: chicagomarathon.com, Bank of America\n\n@chimarathon\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #chicagomarathon #marathon #marathonlottery"
+}
