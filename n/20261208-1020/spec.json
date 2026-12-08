@@ -1,0 +1,60 @@
+{
+ "date": "8 DEC 2026",
+ "title": "Gold Coast opens its *first ballot*",
+ "hook": "Marathon and half places are now drawn, not raced for.",
+ "icon": "calendar",
+ "seed": 11,
+ "category": "REGISTRATION",
+ "accent": "#4D8DFF",
+ "accentDeep": "#3162B3",
+ "hue": 146,
+ "kicker": "NEWS · REGISTRATION",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "A *ballot* replaces the rush",
+   "c": "Gold Coast Marathon's 2027 ballot opens today, 8 Dec. Under first come, first served, key races sold out within hours.",
+   "icon": "megaphone"
+  },
+  {
+   "label": "Key dates",
+   "h": "You have *until 8 Jan*",
+   "stat": [
+    "8 Jan",
+    "Ballot closes 2027"
+   ],
+   "c": "Offers go out 19–28 Jan, with 72 hours to claim. Race weekend is 3–4 July 2027.",
+   "icon": "calendar"
+  },
+  {
+   "label": "How to enter",
+   "h": "Free to *apply*",
+   "c": "Pay only if drawn: A$275 marathon, A$200 half. Applying early gives no advantage, but don't leave it to the last day.",
+   "icon": "bib"
+  }
+ ],
+ "sources": [
+  "Australasian Leisure Management, 24 Nov",
+  "Time Out Australia, 27 Nov",
+  "As of 8 Dec, 09:20 CET"
+ ],
+ "story": "gold-coast-marathon-2027-first-ballot",
+ "facts": [
+  {
+   "claim": "2027 ballot opens 8 Dec 2026, closes 8 Jan 2027, offers from 19 Jan; replaces first come, first served after key races sold out within hours",
+   "source": "https://www.ausleisure.com.au/news/asics-gold-coast-marathon-introduces-ballot-system-amid-record-entry-demand",
+   "as_of": "2026-11-24"
+  },
+  {
+   "claim": "Outcomes 19-28 Jan, 72 hours to claim; marathon A$275, half A$200; marathon Sun 4 Jul 2027, shorter races 3 Jul",
+   "source": "https://www.timeout.com/australia/news/how-to-enter-the-gold-coast-marathon-112726",
+   "as_of": "2026-11-27"
+  },
+  {
+   "claim": "Free to apply, applying early gives no advantage; official pages differ on closing hour (noon vs 23:59 AEST)",
+   "source": "https://therunningdesk.substack.com/p/gold-coast-ballot-now-opens-at-8am",
+   "as_of": "2026-12-06"
+  }
+ ],
+ "caption": "NEWS: Gold Coast Marathon opens its first ever entry ballot\n\nApplications for the 2027 marathon and half open today, 8 Dec, and close on 8 January; it is free to apply and you pay only if drawn (as of 8 Dec, 09:20 CET). Apply at goldcoastmarathon.com.au.\nSource: Australasian Leisure Management, Time Out Australia\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #marathon #goldcoastmarathon #halfmarathon"
+}
