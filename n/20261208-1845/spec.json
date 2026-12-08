@@ -1,0 +1,70 @@
+{
+ "category": "REGISTRATION",
+ "accent": "#4D8DFF",
+ "accentDeep": "#3162B3",
+ "hue": 146,
+ "kicker": "NEWS · REGISTRATION",
+ "date": "8 DEC 2026",
+ "title": "*350,000* people wanted to run Chicago",
+ "hook": "A record number applied for the 2027 marathon.",
+ "icon": "flame",
+ "seed": 82,
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "Chicago demand hits a *new record*",
+   "c": "More than 350,000 runners applied for the 2027 race, organizers announced on 8 December, the day of the draw.",
+   "icon": "megaphone"
+  },
+  {
+   "label": "The numbers",
+   "h": "From 160,000 to *350,000+*",
+   "stat": [
+    "350k+",
+    "Applications for 2027"
+   ],
+   "c": "There were 160,000 applications for the 2025 race and more than 200,000 for 2026.",
+   "icon": "runner"
+  },
+  {
+   "label": "Why it matters",
+   "h": "Missed out? *Routes remain*",
+   "c": "Official charities and tour operators still offer entries. Race day is 10 October 2027.",
+   "icon": "calendar"
+  }
+ ],
+ "sources": [
+  "Bank of America release (PR Newswire), 8 Dec",
+  "Bank of America releases, Dec 2024 and 2025",
+  "As of 8 Dec 2026, 18:15 CET"
+ ],
+ "story": "chicago-marathon-2027-record-applications",
+ "facts": [
+  {
+   "claim": "Record: more than 350,000 applied for the 2027 race; results sent 8 Dec",
+   "source": "https://www.prnewswire.com/news-releases/2026-bank-of-america-chicago-marathon-sets-new-charity-record-with-nearly-60-million-raised-302960612.html",
+   "source_timestamp": "8 Dec 2026 10:00 ET"
+  },
+  {
+   "claim": "Race day Sun 10 Oct 2027; entries still via official Tour Operator Program",
+   "source": "https://www.prnewswire.com/news-releases/2026-bank-of-america-chicago-marathon-sets-new-charity-record-with-nearly-60-million-raised-302960612.html",
+   "source_timestamp": "8 Dec 2026 10:00 ET"
+  },
+  {
+   "claim": "Official charities offer entries",
+   "source": "https://www.chicagomarathon.com/event-info/event-faqs/",
+   "source_timestamp": "retrieved 7 Dec 2026"
+  },
+  {
+   "claim": "160,000 applications for 2025",
+   "source": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2024/12/event-record-160-000-people-apply-for-the-2025-bank-of-america-c.html",
+   "source_timestamp": "Dec 2024 (headline)"
+  },
+  {
+   "claim": "More than 200,000 applications for 2026",
+   "source": "https://www.runningusa.org/industry-news/bank-of-america-chicago-marathon-shatters-another-record-47-1-million-for-charity/",
+   "source_timestamp": "Dec 2025 (copy of Bank of America release)"
+  }
+ ],
+ "caption": "NEWS: Record 350,000+ applied for the 2027 Chicago Marathon\n\nOrganizers announced the record on draw day, up from more than 200,000 applications for the 2026 race (as of 8 Dec, 18:15 CET). Selected runners have until 15 December, 11:59pm CT, to pay.\nSource: Bank of America (PR Newswire), Running USA\n\n@chimarathon\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #chicagomarathon #marathon #marathonlottery"
+}
