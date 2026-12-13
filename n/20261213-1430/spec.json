@@ -1,0 +1,64 @@
+{
+ "date": "13 DEC 2026",
+ "title": "*Battocletti* and *Schrub* rule Europe",
+ "hook": "Cross country champions crowned in *Belgrade*.",
+ "icon": "trophy",
+ "seed": 62,
+ "category": "RECORDS & RESULTS",
+ "accent": "#FFB000",
+ "accentDeep": "#B37A00",
+ "hue": -31,
+ "kicker": "NEWS · RECORDS & RESULTS",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "Two *European* champions",
+   "c": "Nadia Battocletti (Italy) and Yann Schrub (France) won the senior races in Belgrade on 13 Dec.",
+   "icon": "podium"
+  },
+  {
+   "label": "The numbers",
+   "h": "Three in a *row*",
+   "stat": [
+    "25:47",
+    "Battocletti's winning time"
+   ],
+   "c": "Megan Keith was 8 seconds back and Agathe Guillemot 17 seconds back.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "History and a *photo finish*",
+   "c": "It is Battocletti's seventh individual European cross title. Schrub won a photo finish for his second senior crown.",
+   "icon": "laurel"
+  }
+ ],
+ "sources": [
+  "Atletica Live, 13 Dec",
+  "Reference Trail, 13 Dec"
+ ],
+ "story": "euro-xc-belgrade-2026-result",
+ "facts": [
+  {
+   "claim": "Battocletti 25:47, Keith 25:55, Guillemot 26:04; third consecutive senior title; seventh individual European cross title",
+   "source": "https://atleticalive.it/immensa-nadia-battocletti-settimo-titolo-europeo-di-cross-in-carriera-terzo-consecutivo-tra-le-senior",
+   "ts": "read 2026-12-13 13:55 CET"
+  },
+  {
+   "claim": "Battocletti 25:47, third consecutive title, same podium",
+   "source": "https://www.sportintvoggi.it/atletica/battocletti-oro-agli-europei-di-cross-di-belgrado-terzo-titolo-consecutivo-in-2547/13/12/2026/",
+   "ts": "read 2026-12-13 13:55 CET"
+  },
+  {
+   "claim": "Schrub won the senior men's 8 km in Belgrade; previous senior title Brussels 2023",
+   "source": "https://reference-trail.fr/europe-de-cross-2026-yann-schrub-de-nouveau-sacre-a-belgrade-la-france-championne-par-equipes",
+   "ts": "read 2026-12-13 13:58 CET"
+  },
+  {
+   "claim": "Schrub became European champion in a photo finish (headline in search result; page not fetched)",
+   "source": "https://www.ouest-france.fr/sport/running/cross-country/cross-country-a-la-photo-finish-le-francais-yann-schrub-devient-champion-deurope-a-belgrade-et-realise-une-incroyable-performance-06f5749c-f6ef-11f1-b219-3f5f3696a494",
+   "ts": "seen 2026-12-13 13:58 CET"
+  }
+ ],
+ "caption": "NEWS: Battocletti and Schrub are Europe's cross country champions\n\nItaly's Nadia Battocletti won her third straight senior title in Belgrade today, 13 Dec, in 25:47, 8 seconds ahead of Megan Keith. France's Yann Schrub took the men's race in a photo finish, his second European cross country title.\n\nSource: Atletica Live, Reference Trail, Ouest-France\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #crosscountry #belgrade2026"
+}
