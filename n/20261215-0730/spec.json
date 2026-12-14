@@ -1,0 +1,64 @@
+{
+ "date": "15 DEC 2026",
+ "title": "Satisfy's *carbon racer* has a cowboy heel",
+ "hook": "Meet TheROADIE, a road running shoe due in 2027.",
+ "icon": "shoe",
+ "seed": 4,
+ "category": "DROPS & SHOES",
+ "accent": "#FF3DCB",
+ "accentDeep": "#A82889",
+ "hue": 241,
+ "kicker": "NEWS · DROPS & SHOES",
+ "slides": [
+  {
+   "label": "What dropped",
+   "h": "Satisfy unveils *TheROADIE*",
+   "c": "A western-inspired road shoe with a cowboy-boot heel. It was first shown at The Running Event in Texas in early December.",
+   "icon": "shoe2"
+  },
+  {
+   "label": "Key details",
+   "h": "Light, with a *carbon* system",
+   "stat": [
+    "190 g",
+    "Weight, US 10"
+   ],
+   "c": "10 mm drop, PEBA and TPU supercritical foams and a carbon system made with Toray.",
+   "icon": "bolt"
+  },
+  {
+   "label": "Why it's hyped",
+   "h": "A boot heel on a *road racer*",
+   "c": "The open midfoot and separate heel look unlike most race shoes. Release is expected in 2027. No price or exact date yet.",
+   "icon": "flame"
+  }
+ ],
+ "sources": [
+  "Hypebeast, Dec 2026",
+  "Gear Patrol, 14 Dec 2026"
+ ],
+ "story": "satisfy-theroadie-unveil-2027",
+ "facts": [
+  {
+   "claim": "TheROADIE: western-inspired road shoe, cowboy-boot heel, 190 g US 10, 10 mm drop, carbon system with Toray, release in 2027",
+   "source": "https://hypebeast.com/2026/12/satisfy-unveils-western-inspired-road-runner-theroadie-launch",
+   "ts": "2026-12 (fetched 14 Dec; page date not shown, picked up by KhanList 13 Dec 09:12 UTC)"
+  },
+  {
+   "claim": "6.7 oz US 10, 10 mm drop, PEBA/TPU supercritical foams, Toray carbon, open midfoot, 2027, price not announced",
+   "source": "https://www.gearpatrol.com/footwear/satisfy-theroadie-running-shoe/",
+   "ts": "2026-12-14T16:41Z"
+  },
+  {
+   "claim": "First shown at The Running Event, San Antonio, 1-3 Dec 2026",
+   "source": "https://kenlu.net/2026/12/satisfy-theroadie-leak-news/",
+   "ts": "2026-12-03"
+  },
+  {
+   "claim": "Instagram handle satisfyrunning",
+   "source": "https://satisfyrunning.com/",
+   "ts": "2026-12-14"
+  }
+ ],
+ "caption": "NEWS: Satisfy unveils TheROADIE, a carbon road shoe with a cowboy heel\n\nSatisfy's new road racer weighs 190 g (US 10), has a 10 mm drop and a carbon system developed with Toray. As of 14 Dec it is due in 2027, with no price or exact date announced.\n\nSource: Hypebeast, Gear Patrol\n\nSatisfy: @satisfyrunning\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #satisfyrunning #supershoes #runningshoes"
+}
