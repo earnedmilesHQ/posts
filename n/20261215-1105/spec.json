@@ -1,0 +1,25 @@
+{
+ "date": "15 DEC 2026",
+ "title": "Valencia 2027 *ballot opens* today",
+ "hook": "Free entry to the Valencia Marathon draw runs *until 21 Dec*.",
+ "icon": "calendar",
+ "seed": 61,
+ "category": "REGISTRATION",
+ "accent": "#4D8DFF",
+ "accentDeep": "#3162B3",
+ "hue": 146,
+ "kicker": "NEWS · REGISTRATION",
+ "slides": [
+  {"label":"What happened","h":"The *ballot* is open","c":"The public draw for the 2027 Valencia Marathon opens today, 15 Dec, at 11:00 Spanish time, after the loyalty window for 2026 runners.","icon":"calendar"},
+  {"label":"Key dates","h":"Closes *21 Dec*","stat":["21 Dec","Ballot closes 10:59"],"c":"Draw in January 2027 before a notary, no exact day yet. Race day is Sunday 5 December 2027.","icon":"calendar"},
+  {"label":"How to enter","h":"Free, with a *€5 hold*","c":"Entry is free; a €5 card hold is released after 15 days. Winners pay €180 (reportedly plus a €4 one-day licence if needed).","icon":"bib"}
+ ],
+ "sources": ["Marathon Handbook, 10 Dec 2026","Marathons.com, 10 Dec 2026"],
+ "story": "valencia-marathon-2027-ballot",
+ "facts": [
+  {"claim":"Ballot opens 15 Dec 2026 11:00, closes 21 Dec 10:59 Spain time; race 5 Dec 2027; draw Jan 2027 before notary; free with €5 hold; winner fee €180","source":"https://marathonhandbook.com/valencia-marathon-2027-registration/","ts":"published 2026-12-10 13:43"},
+  {"claim":"Lottery 15 Dec 11:00 - 21 Dec 10:59; race 5 Dec 2027","source":"https://www.marathons.com/en/marathon/valencia-marathon-2027-registration-is-open-here-s-how-to-get-a-bib_8xv2","ts":"2026-12-10"},
+  {"claim":"Same dates (third source)","source":"https://fatmarathoner.com/valencia-marathon-2027-entry/","ts":"2026-12-10"}
+ ],
+ "caption": "NEWS: Valencia Marathon 2027 ballot opens today\n\nThe public draw for the 2027 Valencia Marathon opens today, 15 Dec, at 11:00 Spanish time and closes 21 Dec at 10:59. Entry is free with a €5 card hold; the race is on 5 Dec 2027.\n\nSource: Marathon Handbook, Marathons.com\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #valenciamarathon #marathon #marathonballot"
+}
