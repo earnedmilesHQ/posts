@@ -1,38 +1,8 @@
-{
- "category": "REGISTRATION",
- "accent": "#4D8DFF",
- "accentDeep": "#3162B3",
- "hue": 146,
- "kicker": "NEWS · REGISTRATION",
- "date": "8 DEC 2026",
- "title": "*350,000* people wanted to run Chicago",
- "hook": "A record number applied for the 2027 marathon.",
- "icon": "flame",
- "seed": 82,
- "slides": [
-  {
-   "label": "What happened",
-   "h": "Chicago demand hits a *new record*",
-   "c": "More than 350,000 runners applied for the 2027 race, organizers announced on 8 December, the day of the draw.",
-   "icon": "megaphone"
-  },
-  {
-   "label": "The numbers",
-   "h": "From 160,000 to *350,000+*",
-   "stat": ["350k+", "Applications for 2027"],
-   "c": "There were 160,000 applications for the 2025 race and more than 200,000 for 2026.",
-   "icon": "runner"
-  },
-  {
-   "label": "Why it matters",
-   "h": "Missed out? *Routes remain*",
-   "c": "Official charities and tour operators still offer entries. Race day is 10 October 2027.",
-   "icon": "calendar"
-  }
- ],
- "sources": [
-  "Bank of America release (PR Newswire), 8 Dec",
-  "Bank of America releases, Dec 2024 and 2025",
-  "As of 8 Dec 2026, 18:15 CET"
- ]
-}
+{"date":"19 DEC 2026","title":"Montgomery chases the *24h world record*","hook":"Phoenix track, 24 hours, one target: beat 198.6 miles. Starts 16:00 CET.","icon":"stopwatch","seed":7,
+"category":"LIVE","accent":"#FF4A2E","accentDeep":"#B33320","hue":-64,"kicker":"NEWS · LIVE",
+"slides":[
+ {"label":"The attempt","h":"Ryan Montgomery goes for the *world record*","c":"Desert Solstice in Phoenix starts at 8:00 local, 16:00 CET on 19 Dec. Montgomery aims to beat the 24-hour world record on a 400 m track.","icon":"runner"},
+ {"label":"The numbers","h":"Beat *Sorokin's* mark","stat":["198.6 mi","24h world record"],"c":"Aleksandr Sorokin ran 319.614 km (198.6 miles) in 2022. Montgomery targets 200+ miles, about 805 laps.","icon":"stopwatch"},
+ {"label":"Why it matters","h":"An ultra record on *one track*","c":"A new mark would reset what is possible over 24 hours. Pre-race info as of 19 Dec, 14:30 CET; the result is not known yet.","icon":"trophy"}
+],
+"sources":["Ultra Minute, 18 Dec 2026","CITIUS Mag, 20 Oct 2026"]}
