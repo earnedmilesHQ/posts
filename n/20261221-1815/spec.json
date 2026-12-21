@@ -1,0 +1,79 @@
+{
+ "date": "21 DEC 2026",
+ "title": "Montgomery: *fast 100 miles*, no 24h record",
+ "hook": "100 miles in 11:23:44, reportedly an American track record.",
+ "icon": "stopwatch",
+ "seed": 11,
+ "category": "RECORDS & RESULTS",
+ "accent": "#FFB000",
+ "accentDeep": "#B37A00",
+ "hue": -31,
+ "kicker": "NEWS \u00b7 RECORDS & RESULTS",
+ "slides": [
+  {
+   "label": "What happened",
+   "h": "World record bid *stops at 108 miles*",
+   "c": "Ryan Montgomery went for the 24-hour world record at Desert Solstice in Phoenix, 19-20 Dec. He stopped early, at 108 miles.",
+   "icon": "runner"
+  },
+  {
+   "label": "The numbers",
+   "h": "A fast *100 miles* on the way",
+   "stat": [
+    "11:23:44",
+    "100 mile split"
+   ],
+   "c": "Reportedly a new American track record, pending ratification. That is about 6:50 per mile.",
+   "icon": "stopwatch"
+  },
+  {
+   "label": "Why it matters",
+   "h": "The big mark *still stands*",
+   "c": "Aleksandr Sorokin's 24-hour world record of 198.6 miles survives. Pete Kostelnick won the race with about 163 miles. As of 21 Dec.",
+   "icon": "trophy"
+  }
+ ],
+ "sources": [
+  "iRunFar, 21 Dec 2026",
+  "Road Race Management, 21 Dec 2026"
+ ],
+ "story": "desert-solstice-2026-montgomery-result",
+ "facts": [
+  {
+   "claim": "Montgomery's 24h WR attempt ended at 108 miles (RRM 108.4)",
+   "url": "https://www.irunfar.com/the-split-sheet-december-21-2026",
+   "ts": "2026-12-21"
+  },
+  {
+   "claim": "100 miles 11:23:44 (iRunFar 11:24), pending USA/American track record; avg 6:50 per mile",
+   "url": "https://rrm.com/2026/news/rrw-results-catch-up-december-13-18-20/",
+   "ts": "2026-12-21"
+  },
+  {
+   "claim": "New American track 100-mile record; Bitter's 11:19 (2019) remains overall American best",
+   "url": "https://www.irunfar.com/the-split-sheet-december-21-2026",
+   "ts": "2026-12-21"
+  },
+  {
+   "claim": "Pete Kostelnick won 24h: 162.9 mi (iRunFar), 162.7 (RRM)",
+   "url": "https://www.irunfar.com/the-split-sheet-december-21-2026",
+   "ts": "2026-12-21"
+  },
+  {
+   "claim": "Sorokin 24h world record 198.6 mi (319.614 km)",
+   "url": "https://citiusmag.com/articles/ryan-montgomery-interview-chasing-24-hour-race-record",
+   "ts": "2026-10-20"
+  },
+  {
+   "claim": "Handle @ultra.ryan",
+   "url": "https://gognarly.com/blogs/blog/gnarly-athlete-profile-ryan-montgomery",
+   "ts": "sponsor profile"
+  },
+  {
+   "claim": "Handle @aravaiparunning",
+   "url": "https://aravaiparunning.com/racing-team",
+   "ts": "official"
+  }
+ ],
+ "caption": "NEWS: Ryan Montgomery runs 100 miles in 11:23:44, 24h world record stands\n\n@ultra.ryan stopped at 108 miles in his 24-hour world record attempt at Desert Solstice in Phoenix (@aravaiparunning). His 100-mile split is reportedly a new American track record, pending ratification. As of 21 Dec.\n\nSource: iRunFar, Road Race Management\n\nFollow @earnedmileshq for running news and one running idea a day.\n\n#runningnews #running #runnersofinstagram #ultrarunning #100miles #24hourrace"
+}
